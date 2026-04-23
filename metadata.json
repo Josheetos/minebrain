@@ -1,0 +1,6 @@
+{
+  "name": "Minecraft Agent Cognitive Engine",
+  "description": "An autonomous AI simulator for Minecraft agents, handling survival, evolution, and cultural development through a structured cognitive loop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
